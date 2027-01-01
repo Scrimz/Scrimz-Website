@@ -364,7 +364,7 @@
                     <h2>Introduction</h2>
 
                     <p>
-                        When an application is vulnerable to Stored Self-XSS and uses cookie-based authentication, there are several ways to escalate the “self” factor. However, when it comes to JWT-based implementations, which are widely used in single-page applications (SPAs), fewer documented techniques demonstrate how these vulnerabilities can be escalated. 
+                        When an application is vulnerable to Stored Self-XSS and uses cookie-based authentication, there are several ways to escalate the “self” factor. However, when it comes to JWT-based implementations, fewer documented techniques demonstrate how these vulnerabilities can be escalated. 
                     </p>
                     
                     <p>
@@ -375,7 +375,7 @@
 
                     <p>
                         <em>
-                            * For Demonstration purposes, I built an SPA environment using Claude, which I'll refer to as <code class="inline-code">target.com</code>. The application stores its JWT in localStorage, a practice that is surprisingly common in real-world environments. *
+                            * For Demonstration purposes, I built a lab environment using Claude, which I'll refer to as <code class="inline-code">target.com</code>. The application stores its JWT in localStorage, a practice that is surprisingly common in real-world environments. *
                         </em>
                     </p>
 
@@ -453,7 +453,7 @@
                         </li>
 
                         <li>
-                            Prepare the Stored Self-XSS to generate a <code class="inline-code">blob:</code> URL containing the final weaponized payload and navigate the top-level browsing context to the resulting URL.
+                            Prepare the Stored Self-XSS to generate a <code class="inline-code">blob:</code> URL containing the weaponized JavaScript code and navigate the top-level browsing context to the resulting URL.
 
                             <div class="code-block-container">
                                 <pre><code>&lt;script&gt;
@@ -518,7 +518,7 @@ top.location = blobUrl;
                     </p>
 
                     <p>
-                        One thing worth considering, though, is that framing can be selectively allowed for specific pages through CSP rules. If you didn’t know, these rules override the <code class="inline-code">X-Frame-Options</code> header.
+                        One thing worth considering, though, is that framing can be selectively allowed for specific pages through CSP rules. If you didn’t know, these rules prevail over the <code class="inline-code">X-Frame-Options</code> header.
                     </p>
 
                     <p>
@@ -579,8 +579,9 @@ top.location = blobUrl;
         </main>
 
         <footer>
-            © 2026 Christos Dimitropoulos
+            © 2027 Christos Dimitropoulos
         </footer>
     </div>
+    <script src="../js/articles.js" defer></script>
 </body>
 </html>
